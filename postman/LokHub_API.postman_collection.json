@@ -1,7 +1,7 @@
 {
   "info": {
     "_postman_id": "da0fe49f-e424-4b96-8f55-49f7db0583dc",
-    "name": "RESTful API Boilerplate",
+    "name": "LokHub API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [
@@ -56,8 +56,12 @@
             },
             "url": {
               "raw": "{{baseUrl}}/login",
-              "host": ["{{baseUrl}}"],
-              "path": ["login"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "login"
+              ]
             }
           },
           "response": []
@@ -101,8 +105,12 @@
             },
             "url": {
               "raw": "{{baseUrl}}/register",
-              "host": ["{{baseUrl}}"],
-              "path": ["register"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "register"
+              ]
             }
           },
           "response": []
@@ -151,8 +159,12 @@
             },
             "url": {
               "raw": "{{baseUrl}}/change-password",
-              "host": ["{{baseUrl}}"],
-              "path": ["change-password"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "change-password"
+              ]
             }
           },
           "response": []
@@ -192,8 +204,13 @@
             },
             "url": {
               "raw": "{{baseUrl}}/misc/change-language",
-              "host": ["{{baseUrl}}"],
-              "path": ["misc", "change-language"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "misc",
+                "change-language"
+              ]
             }
           },
           "response": []
@@ -235,8 +252,12 @@
             },
             "url": {
               "raw": "{{baseUrl}}/users",
-              "host": ["{{baseUrl}}"],
-              "path": ["users"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users"
+              ]
             }
           },
           "response": []
@@ -272,8 +293,13 @@
             },
             "url": {
               "raw": "{{baseUrl}}/users/3",
-              "host": ["{{baseUrl}}"],
-              "path": ["users", "3"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "3"
+              ]
             }
           },
           "response": []
@@ -306,8 +332,13 @@
             },
             "url": {
               "raw": "{{baseUrl}}/users/9",
-              "host": ["{{baseUrl}}"],
-              "path": ["users", "9"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "9"
+              ]
             }
           },
           "response": []
@@ -351,8 +382,13 @@
             },
             "url": {
               "raw": "{{baseUrl}}/users/5",
-              "host": ["{{baseUrl}}"],
-              "path": ["users", "5"]
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "5"
+              ]
             }
           },
           "response": []

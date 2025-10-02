@@ -1,7 +1,7 @@
 {
-  "name": "express-typescript-typeorm-boilerplate",
+  "name": "lokhub-api",
   "version": "1.0.0",
-  "description": "RESTful API boilerplate with Typescript, TypeORM, ExpressJs & Mocha.",
+  "description": "LokHub RESTful API with Typescript, TypeORM, ExpressJs & Mocha.",
   "scripts": {
     "dev": "debug=* NODE_PATH=./src ts-node-dev --respawn ./src/index.ts",
     "build": "rimraf dist && tsc",
@@ -47,7 +47,7 @@
     "@types/body-parser": "^1.19.2",
     "@types/chai": "^4.3.1",
     "@types/cors": "^2.8.12",
-    "@types/express": "^4.17.13",
+    "@types/express": "^4.17.23",
     "@types/jsonwebtoken": "^8.5.8",
     "@types/mocha": "^9.1.1",
     "@types/morgan": "^1.9.3",

@@ -2,7 +2,7 @@ version: '3'
 
 services:
   db_postgres:
-    container_name: 'db_boilerplate'
+    container_name: 'db_lokhub'
     image: 'postgres:14.2-alpine'
     restart: always
     env_file:
@@ -10,9 +10,9 @@ services:
     ports:
       - '5432:5432'
     volumes:
-      - ./database/boilerplate:/var/lib/postgresql/data/
+      - ./database/lokhub:/var/lib/postgresql/data/
 
-  be_boilerplate:
+  be_lokhub:
     entrypoint: /bin/sh './scripts/be-node-dev.sh'
     env_file:
       - .env
@@ -23,8 +23,8 @@ services:
     links:
       - db_postgres
 
-  be_boilerplate_test:
-    container_name: 'be_boilerplate_test'
+  be_lokhub_test:
+    container_name: 'be_lokhub_test'
     command: sh -c "echo 'Test container ready' && tail -f /dev/null"
     build: .
     stdin_open: true
